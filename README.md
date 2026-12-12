@@ -1,7 +1,7 @@
 <!-- NAV_START -->
-> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik-dey-28/scientific-calculator-linux/tree/main) | [📥 `downloads` Branch](https://github.com/souvik-dey-28/scientific-calculator-linux/tree/downloads) | [📦 Releases & Assets](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1) | [🌐 Live Web / Download Center](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/) | [📖 `DOWNLOAD.md`](https://github.com/souvik-dey-28/scientific-calculator-linux/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik-dey-28/TCS-Scientific-Calculator)
+> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik-dey-28/scientific-calculator-linux/tree/main) | [📥 `downloads` Branch](https://github.com/souvik-dey-28/scientific-calculator-linux/tree/downloads) | [📦 Release Assets](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/tag/v1.0.1) | [🌐 All-Platforms Download Center](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/) | [📖 `DOWNLOAD.md`](https://github.com/souvik-dey-28/scientific-calculator-linux/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik-dey-28/TCS-Scientific-Calculator)
 >
-> **Direct Assets (`v1.0.1`):** [⬇️ Setup (.EXE)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Setup-1.0.1-win-x64.exe) · [⬇️ Installer (.MSI)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-1.0.1-win-x64.msi) · [⬇️ Portable (.EXE)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) · [⬇️ Chrome Extension (.ZIP)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/tcs-scientific-calculator-chrome-extension.zip) · [🌐 Open Web Calculator](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/live-web/Calculator.html)
+> **Direct Platform Downloads:** [⬇️ Ubuntu / Kali Package (.DEB, 47 KB)](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/download/v1.0.1/tcs-scientific-calculator_1.0.1_all.deb) · [⬇️ Linux Source Tarball (.TAR.GZ, 50 KB)](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/download/v1.0.1/tcs-scientific-calculator-1.0.1-linux.tar.gz)
 <!-- NAV_END -->
 
 # Scientific Calculator (Ubuntu & Kali Linux)
@@ -61,20 +61,14 @@ scientific-calculator-linux/
 
 
 
-## Direct Downloads & Assets (`v1.0.1`)
 
-- **All-in-One Download Portal**: [https://souvik-dey-28.github.io/TCS-Scientific-Calculator/](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/)
-- **Live TCS Web Calculator**: [https://souvik-dey-28.github.io/TCS-Scientific-Calculator/live-web/Calculator.html](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/live-web/Calculator.html)
-- **GitHub Releases (All Installers)**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1)
+## Platform Downloads & Release Assets
 
-| Download | File Name | Direct Link |
+- **This Platform's Release Page**: [https://github.com/souvik-dey-28/scientific-calculator-linux/releases/tag/v1.0.1](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/tag/v1.0.1)
+- **`downloads` Branch**: [https://github.com/souvik-dey-28/scientific-calculator-linux/tree/downloads](https://github.com/souvik-dey-28/scientific-calculator-linux/tree/downloads)
+- **All-Platforms Hub Releases**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases)
+
+| Download | File / Hosting | Link |
 | :--- | :--- | :--- |
-| Unified Web & Download Center | Hosted via GitHub Pages | [Open Unified Site](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/) |
-| Platform Package (`.ZIP`) | `scientific-calculator-linux.zip` | [Download from `downloads` branch](https://github.com/souvik-dey-28/scientific-calculator-linux/raw/downloads/packages/scientific-calculator-linux.zip) |
-| Windows Setup Wizard (`.EXE`) | `TCS-Scientific-Calculator-Setup-1.0.1-win-x64.exe` (`49.25 MB`) | [Download Setup .EXE](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Setup-1.0.1-win-x64.exe) |
-| Windows Installer (`.MSI`) | `TCS-Scientific-Calculator-1.0.1-win-x64.msi` (`48.46 MB`) | [Download .MSI](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-1.0.1-win-x64.msi) |
-| Windows Portable Always-on-Top (`.EXE`) | `TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe` (`133.29 MB`) | [Download Portable .EXE](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) |
-| Chrome Extension (`.ZIP`) | `tcs-scientific-calculator-chrome-extension.zip` (`30 KB`) | [Download Extension .ZIP](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/tcs-scientific-calculator-chrome-extension.zip) |
-| Local Download Card (`.HTML`) | `download.html` | [Download HTML](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/download.html) |
-
-> **Why installers are in Releases & `downloads` branch:** GitHub rejects commits containing files over `100 MB` (Portable `.EXE` is `133.29 MB`), so binaries are served directly through **GitHub Releases** and linked from [`downloads`](https://github.com/souvik-dey-28/scientific-calculator-linux/tree/downloads) & [`DOWNLOAD.md`](./DOWNLOAD.md).
+| Ubuntu / Kali Package (.DEB, 47 KB) | `tcs-scientific-calculator_1.0.1_all.deb` | [Download from Release](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/download/v1.0.1/tcs-scientific-calculator_1.0.1_all.deb) · [From `downloads` branch](https://github.com/souvik-dey-28/scientific-calculator-linux/raw/downloads/packages/tcs-scientific-calculator_1.0.1_all.deb) |
+| Linux Source Tarball (.TAR.GZ, 50 KB) | `tcs-scientific-calculator-1.0.1-linux.tar.gz` | [Download from Release](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/download/v1.0.1/tcs-scientific-calculator-1.0.1-linux.tar.gz) · [From `downloads` branch](https://github.com/souvik-dey-28/scientific-calculator-linux/raw/downloads/packages/tcs-scientific-calculator-1.0.1-linux.tar.gz) |
